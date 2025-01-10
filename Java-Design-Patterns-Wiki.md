@@ -66,14 +66,17 @@ Welcome to the **Java-Design-Patterns** project wiki! This repository contains e
 
 #### Adapter Design Pattern
 **Usage**: To allow incompatible interfaces to work together.
+
 **Best Practice**: Use when integrating legacy code or third-party libraries.
 
 #### Bridge Design Pattern
 **Usage**: To decouple an abstraction from its implementation.
+
 **Best Practice**: Use when both abstraction and implementation need to vary independently.
 
 #### Composite Design Pattern
 **Usage**: To treat individual objects and compositions of objects uniformly.
+
 **Best Practice**: Use for hierarchical structures like file systems or UI components.
 
 #### Decorator Design Pattern
@@ -84,6 +87,7 @@ Welcome to the **Java-Design-Patterns** project wiki! This repository contains e
 
 #### Facade Design Pattern
 **Usage**: To provide a unified interface to a subsystem.
+
 **Best Practice**: Use to simplify complex systems.
 
 #### Flyweight Design Pattern
